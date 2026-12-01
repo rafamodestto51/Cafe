@@ -1,0 +1,267 @@
+﻿
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mon Café - Jaú</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222222;
+            background-color: #ffffff;
+            line-height: 1.4;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+       
+        .superinfo-bg {
+            background-color: #3b2314;
+            color: #ffffff;
+            font-size: 0.875rem;
+        }
+
+        .superinfo {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 10px 15px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        
+        .menu-bg {
+            background-color: #5c3720;
+            color: #ffffff;
+        }
+
+        .menu {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .menu-logo {
+            font-size: 1.75rem;
+            font-weight: bold;
+        }
+
+        .menu-nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .menu-nav a {
+            padding: 6px 8px;
+            display: block;
+        }
+
+
+        .titulo-secao {
+            max-width: 960px;
+            margin: 50px auto 24px auto;
+            padding: 0 15px;
+            font-size: 2rem;
+        }
+
+       
+        .sobre {
+            max-width: 960px;
+            margin: 0 auto 50px auto;
+            padding: 0 15px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .sobre-info {
+            flex: 2 1 300px;
+        }
+
+            .sobre-info p {
+                margin-bottom: 14px;
+                color: #444444;
+            }
+
+       
+        .produtos {
+            max-width: 960px;
+            margin: 0 auto 50px auto;
+            padding: 0 15px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-end;
+            gap: 20px;
+        }
+
+        .produto-item {
+            flex: 1 1 260px;
+            background-color: #f7f7f7;
+            border-top: 6px solid #5c3720;
+            padding: 24px;
+        }
+
+            .produto-item h2 {
+                font-size: 1.35rem;
+                margin-bottom: 8px;
+                color: #3b2314;
+            }
+
+        .produto-preco {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin: 12px 0;
+            color: #222222;
+        }
+
+        .produto-item ul li {
+            padding: 6px 0;
+            border-bottom: 1px solid #e2e2e2;
+            font-size: 0.95rem;
+        }
+
+        
+        .footer {
+            background-color: #5c3720;
+            color: #ffffff;
+            padding: 28px 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="superinfo-bg">
+        <div class="superinfo">
+            <span>Ter a Dom: 08h às 20h</span>
+            <span>Jaú - SP</span>
+            <span>contato@moncafejau.com.br</span>
+        </div>
+    </div>
+
+    <header class="menu-bg">
+        <div class="menu">
+            <a href="#" class="menu-logo">Mon Café</a>
+            <nav class="menu-nav">
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#cardapio">Cardápio</a></li>
+                    <li><a href="#combos">Combos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="sobre">
+        <h1 class="titulo-secao">Sobre</h1>
+        <div class="sobre">
+            <div class="sobre-info">
+                <p>
+                    O <strong>Mon Café</strong> em Jaú reúne cafés especiais, bebidas preparadas na hora e opções para acompanhar o seu dia a dia.
+                </p>
+                <p>
+                    Esta estrutura foi montada com Flexbox para você ajustar facilmente os itens, descrições e preços reais do estabelecimento.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="cardapio">
+        <h2 class="titulo-secao">Cardápio (Valores Ilustrativos)</h2>
+        <div class="produtos">
+            <div class="produto-item">
+                <h2>Espresso Clássico</h2>
+                <div class="produto-preco">R$ 8,00</div>
+                <ul>
+                    <li>Extração curta ou longa</li>
+                    <li>Grãos selecionados</li>
+                    <li>Servido na xícara quente</li>
+                </ul>
+            </div>
+
+            <div class="produto-item">
+                <h2>Cappuccino Cremoso</h2>
+                <div class="produto-preco">R$ 14,00</div>
+                <ul>
+                    <li>Espresso, leite vaporizado e espuma</li>
+                    <li>Finalização com canela ou cacau</li>
+                    <li>Opção quente ou gelado</li>
+                </ul>
+            </div>
+
+            <div class="produto-item">
+                <h2>Pão de Queijo Artesanal</h2>
+                <div class="produto-preco">R$ 9,00</div>
+                <ul>
+                    <li>Casquinha crocante e interior macio</li>
+                    <li>Assado na hora</li>
+                    <li>Porção individual</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="combos">
+        <h2 class="titulo-secao">Combos (Valores Ilustrativos)</h2>
+        <div class="produtos">
+            <div class="produto-item">
+                <h2>Combo Manhã</h2>
+                <div class="produto-preco">R$ 21,00</div>
+                <ul>
+                    <li>1 Cappuccino Cremoso</li>
+                    <li>1 Pão de Queijo Artesanal</li>
+                </ul>
+            </div>
+
+            <div class="produto-item">
+                <h2>Combo Tarde a Dois</h2>
+                <div class="produto-preco">R$ 38,00</div>
+                <ul>
+                    <li>2 Bebidas à escolha</li>
+                    <li>2 Acompanhamentos do cardápio</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>Mon Café - Jaú/SP • Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+</head>
+<body>
+
+</body>
+</html>
